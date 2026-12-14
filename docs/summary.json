@@ -1,338 +1,338 @@
 {
  "apps": {
   "Angel One": {
-   "reviews": 800,
+   "reviews": 1598,
    "from": "2026-10-27",
-   "to": "2026-11-10",
-   "negative_pct": 21.4,
-   "avg_stars": 3.97,
+   "to": "2026-12-13",
+   "negative_pct": 22.2,
+   "avg_stars": 3.92,
    "llm_labelled_pct": 100.0,
    "negative_by_journey": [
     {
      "journey": "general",
-     "share_pct": 26.3,
-     "count": 45,
+     "share_pct": 27.3,
+     "count": 97,
      "top_issue": "other"
     },
     {
      "journey": "orders_trading",
-     "share_pct": 19.3,
-     "count": 33,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "app_performance",
-     "share_pct": 15.2,
-     "count": 26,
+     "share_pct": 23.4,
+     "count": 83,
      "top_issue": "crash_slow"
     },
     {
-     "journey": "discovery_research",
-     "share_pct": 9.4,
-     "count": 16,
-     "top_issue": "missing_feature"
+     "journey": "app_performance",
+     "share_pct": 16.1,
+     "count": 57,
+     "top_issue": "crash_slow"
     },
     {
      "journey": "charges_pricing",
-     "share_pct": 8.8,
-     "count": 15,
+     "share_pct": 12.4,
+     "count": 44,
      "top_issue": "unexpected_charges"
     },
     {
      "journey": "support_service",
-     "share_pct": 7.0,
-     "count": 12,
-     "top_issue": "poor_support"
-    },
-    {
-     "journey": "funds",
-     "share_pct": 5.8,
-     "count": 10,
-     "top_issue": "delay"
-    },
-    {
-     "journey": "onboarding_kyc",
-     "share_pct": 4.1,
-     "count": 7,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "account_access",
-     "share_pct": 3.5,
-     "count": 6,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "portfolio_tracking",
-     "share_pct": 0.6,
-     "count": 1,
-     "top_issue": "delay"
-    }
-   ],
-   "quotes": {
-    "general": [
-     "bakwas",
-     "not bad"
-    ],
-    "orders_trading": [
-     "Worst app ever for trading.... Hangs too much. Better choose other apps. The basket order thing doesn't really work, can't open real time option chain it gets stuck on some differe",
-     "Automatic exit position after 80% loss. Very difficult for tradining. I uninstall this service app. Why is this auto exit at 80% loss, as we have balance in account too. We pay you"
-    ],
-    "app_performance": [
-     "Worst app for trading. hanging many times a day.",
-     "lagging issue. charts stuck issue. and customer care unable to solve"
-    ]
-   }
-  },
-  "Zerodha Kite": {
-   "reviews": 800,
-   "from": "2026-09-23",
-   "to": "2026-11-10",
-   "negative_pct": 31.1,
-   "avg_stars": 3.6,
-   "llm_labelled_pct": 100.0,
-   "negative_by_journey": [
-    {
-     "journey": "discovery_research",
-     "share_pct": 37.3,
-     "count": 93,
-     "top_issue": "crash_slow"
-    },
-    {
-     "journey": "orders_trading",
-     "share_pct": 22.5,
-     "count": 56,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "general",
-     "share_pct": 8.4,
-     "count": 21,
-     "top_issue": "other"
-    },
-    {
-     "journey": "app_performance",
-     "share_pct": 7.6,
-     "count": 19,
-     "top_issue": "crash_slow"
-    },
-    {
-     "journey": "support_service",
-     "share_pct": 6.0,
-     "count": 15,
-     "top_issue": "poor_support"
-    },
-    {
-     "journey": "charges_pricing",
-     "share_pct": 6.0,
-     "count": 15,
-     "top_issue": "unexpected_charges"
-    },
-    {
-     "journey": "funds",
-     "share_pct": 4.0,
-     "count": 10,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "account_access",
-     "share_pct": 3.6,
-     "count": 9,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "portfolio_tracking",
-     "share_pct": 2.4,
-     "count": 6,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "onboarding_kyc",
-     "share_pct": 2.0,
-     "count": 5,
-     "top_issue": "failure"
-    }
-   ],
-   "quotes": {
-    "discovery_research": [
-     "After last update, chart loading has become very sluggish on mobile and at times it never opens the chart. And earlier, in such case, we could press at refresh sign & it somehow wo",
-     "unable to load chart"
-    ],
-    "orders_trading": [
-     "chart \u0915\u094d\u092f\u094b\u0902 \u0928\u0939\u0940\u0902. \u0932\u094b\u0921 \u0939\u094b \u0930\u0939\u093e \u0939\u0948\u0902 \u0926\u094b \u0924\u0940\u0928 \u0926\u093f\u0928 \u0938\u0947",
-     "better SIP features are available in the previous version , which is not available now like we can set GTT order , stock SIP, and quantity together in a single basket order ."
-    ],
-    "general": [
-     "Company Ok, But Your app is old, see Upstox App They Developed every month and All Details User Friendly... Your App Total Waste",
-     "Sabse Dhatiya App, interface was no user friendly,"
-    ]
-   }
-  },
-  "Groww": {
-   "reviews": 800,
-   "from": "2026-11-04",
-   "to": "2026-11-10",
-   "negative_pct": 11.2,
-   "avg_stars": 4.43,
-   "llm_labelled_pct": 100.0,
-   "negative_by_journey": [
-    {
-     "journey": "funds",
-     "share_pct": 20.0,
-     "count": 18,
-     "top_issue": "delay"
-    },
-    {
-     "journey": "orders_trading",
-     "share_pct": 20.0,
-     "count": 18,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "general",
-     "share_pct": 17.8,
-     "count": 16,
-     "top_issue": "other"
-    },
-    {
-     "journey": "charges_pricing",
-     "share_pct": 16.7,
-     "count": 15,
-     "top_issue": "unexpected_charges"
-    },
-    {
-     "journey": "app_performance",
-     "share_pct": 5.6,
-     "count": 5,
-     "top_issue": "crash_slow"
-    },
-    {
-     "journey": "discovery_research",
-     "share_pct": 5.6,
-     "count": 5,
-     "top_issue": "missing_feature"
-    },
-    {
-     "journey": "support_service",
-     "share_pct": 5.6,
-     "count": 5,
-     "top_issue": "poor_support"
-    },
-    {
-     "journey": "account_access",
-     "share_pct": 3.3,
-     "count": 3,
-     "top_issue": "missing_feature"
-    },
-    {
-     "journey": "portfolio_tracking",
-     "share_pct": 3.3,
-     "count": 3,
-     "top_issue": "delay"
-    },
-    {
-     "journey": "onboarding_kyc",
-     "share_pct": 2.2,
-     "count": 2,
-     "top_issue": "missing_feature"
-    }
-   ],
-   "quotes": {
-    "funds": [
-     "There is a very big issue from your platform, sometimes transactions go missing and sometimes transactions get doubled. I have to raise tickets or import external funds to solve th",
-     "I invested three or four years ago and have been trying to withdraw my funds for the last two years, but I'm unable to do so. I'm being told it's not possible because my Paytm Paym"
-    ],
-    "orders_trading": [
-     "app is good. but chart and prices especially strike prices take time longer than usual to refresh.... interface is good and simple. pls improve in above addressed issues.. still th",
-     "Hello Grow Team, I have a request for you: please include a 'Paper Trading' option in this application. This would allow users to thoroughly learn how to trade before investing any"
-    ],
-    "general": [
-     "yusuf ali saiyad",
-     "this is useless app"
-    ]
-   }
-  },
-  "Upstox": {
-   "reviews": 800,
-   "from": "2026-09-26",
-   "to": "2026-11-10",
-   "negative_pct": 29.6,
-   "avg_stars": 3.68,
-   "llm_labelled_pct": 99.9,
-   "negative_by_journey": [
-    {
-     "journey": "general",
-     "share_pct": 26.2,
-     "count": 62,
-     "top_issue": "other"
-    },
-    {
-     "journey": "charges_pricing",
-     "share_pct": 15.6,
-     "count": 37,
-     "top_issue": "unexpected_charges"
-    },
-    {
-     "journey": "orders_trading",
-     "share_pct": 13.1,
-     "count": 31,
-     "top_issue": "failure"
-    },
-    {
-     "journey": "app_performance",
-     "share_pct": 11.8,
-     "count": 28,
-     "top_issue": "crash_slow"
-    },
-    {
-     "journey": "support_service",
-     "share_pct": 10.1,
+     "share_pct": 6.8,
      "count": 24,
      "top_issue": "poor_support"
     },
     {
      "journey": "funds",
-     "share_pct": 8.4,
-     "count": 20,
+     "share_pct": 3.7,
+     "count": 13,
      "top_issue": "delay"
     },
     {
      "journey": "discovery_research",
-     "share_pct": 7.2,
-     "count": 17,
-     "top_issue": "failure"
+     "share_pct": 3.4,
+     "count": 12,
+     "top_issue": "missing_feature"
     },
     {
-     "journey": "portfolio_tracking",
-     "share_pct": 4.2,
-     "count": 10,
+     "journey": "onboarding_kyc",
+     "share_pct": 3.1,
+     "count": 11,
      "top_issue": "failure"
     },
     {
      "journey": "account_access",
-     "share_pct": 3.0,
+     "share_pct": 2.5,
+     "count": 9,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "portfolio_tracking",
+     "share_pct": 1.4,
+     "count": 5,
+     "top_issue": "missing_feature"
+    }
+   ],
+   "quotes": {
+    "general": [
+     "bakwas",
+     "\u090f\u0915\u0926 \u091a\u093e\u0902\u0917\u0932\u0947 \u0906\u0939\u0947 \u092a\u0923 \u091c\u0941\u0928\u0947 \u091c\u0947 \u0910\u092a \u0939\u094b\u0924\u0947 \u0924\u0947 \u091a\u093e\u0902\u0917\u0932\u0947 \u0939\u094b\u0924\u0947"
+    ],
+    "orders_trading": [
+     "I don't know what's wrong with their processor it's not even loading in a minute It's taking longer than other applications . charts are not loading fast, if i tap on one tap exit ",
+     "new update making vary worst app i have loss money because app hang and technical error ,app not working properly they hanging all time and exciting task take lot of time i cant tr"
+    ],
+    "app_performance": [
+     "most of time lack and not refreshing on time 3rd class service very bad aap do not use this aap you lose your money in this type of app",
+     "doesn't operate well in the phone....if there's issue with my device then the app should say it's not compitable for your device nd all but there's no such notification too it just"
+    ]
+   }
+  },
+  "Zerodha Kite": {
+   "reviews": 1214,
+   "from": "2026-09-23",
+   "to": "2026-12-13",
+   "negative_pct": 29.1,
+   "avg_stars": 3.66,
+   "llm_labelled_pct": 100.0,
+   "negative_by_journey": [
+    {
+     "journey": "orders_trading",
+     "share_pct": 56.7,
+     "count": 200,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "general",
+     "share_pct": 10.8,
+     "count": 38,
+     "top_issue": "other"
+    },
+    {
+     "journey": "app_performance",
+     "share_pct": 7.6,
+     "count": 27,
+     "top_issue": "crash_slow"
+    },
+    {
+     "journey": "charges_pricing",
+     "share_pct": 5.7,
+     "count": 20,
+     "top_issue": "unexpected_charges"
+    },
+    {
+     "journey": "support_service",
+     "share_pct": 5.1,
+     "count": 18,
+     "top_issue": "poor_support"
+    },
+    {
+     "journey": "account_access",
+     "share_pct": 4.2,
+     "count": 15,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "funds",
+     "share_pct": 4.2,
+     "count": 15,
+     "top_issue": "delay"
+    },
+    {
+     "journey": "discovery_research",
+     "share_pct": 2.3,
+     "count": 8,
+     "top_issue": "missing_feature"
+    },
+    {
+     "journey": "onboarding_kyc",
+     "share_pct": 1.7,
+     "count": 6,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "portfolio_tracking",
+     "share_pct": 1.7,
+     "count": 6,
+     "top_issue": "failure"
+    }
+   ],
+   "quotes": {
+    "orders_trading": [
+     "The main feedback is for automatically sticky pins > spot 2 getting changed, I've set it multiple time, after some days I don't why, the Nifty Bank gets as spot two? I know it's ri",
+     "In the Zerodha trading app, there is currently no option to set both a stop-loss and a take-profit directly on the chart. Could you please add this feature in a future update?"
+    ],
+    "general": [
+     "Company Ok, But Your app is old, see Upstox App They Developed every month and All Details User Friendly... Your App Total Waste",
+     "Sabse Dhatiya App, interface was no user friendly,"
+    ],
+    "app_performance": [
+     "New update as of 11 Dec is very worst. The usability is horrible. The bottom bar menu redesign is very worst and not user friendly. Pls add support to arrange and customise bottom ",
+     "slow"
+    ]
+   }
+  },
+  "Groww": {
+   "reviews": 1599,
+   "from": "2026-11-04",
+   "to": "2026-12-13",
+   "negative_pct": 11.1,
+   "avg_stars": 4.43,
+   "llm_labelled_pct": 100.0,
+   "negative_by_journey": [
+    {
+     "journey": "orders_trading",
+     "share_pct": 23.6,
+     "count": 42,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "general",
+     "share_pct": 20.2,
+     "count": 36,
+     "top_issue": "other"
+    },
+    {
+     "journey": "charges_pricing",
+     "share_pct": 12.4,
+     "count": 22,
+     "top_issue": "unexpected_charges"
+    },
+    {
+     "journey": "support_service",
+     "share_pct": 11.8,
+     "count": 21,
+     "top_issue": "poor_support"
+    },
+    {
+     "journey": "funds",
+     "share_pct": 10.7,
+     "count": 19,
+     "top_issue": "delay"
+    },
+    {
+     "journey": "app_performance",
+     "share_pct": 7.9,
+     "count": 14,
+     "top_issue": "crash_slow"
+    },
+    {
+     "journey": "onboarding_kyc",
+     "share_pct": 5.1,
+     "count": 9,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "portfolio_tracking",
+     "share_pct": 4.5,
+     "count": 8,
+     "top_issue": "missing_feature"
+    },
+    {
+     "journey": "account_access",
+     "share_pct": 3.4,
+     "count": 6,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "discovery_research",
+     "share_pct": 0.6,
+     "count": 1,
+     "top_issue": "missing_feature"
+    }
+   ],
+   "quotes": {
+    "orders_trading": [
+     "maha Ghatia app...bahut hi baar hang hoti hai aur loss hume bear karna padta hai\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21",
+     "app is good. but chart and prices especially strike prices take time longer than usual to refresh.... interface is good and simple. pls improve in above addressed issues.. still th"
+    ],
+    "general": [
+     "bekar app. ghatiya app. shame on this kind of app. zero\u2b50 to this app. bilkul bekar app hai. don't trust this kind of app. option nhi hai main toh zero \u2b50 hi doonga. sebi ko monitori",
+     "yusuf ali saiyad"
+    ],
+    "charges_pricing": [
+     "It's user friendly but charges are too high compared to its competitor.",
+     "Grow charges excessively high fees for F&O trading, including brokerage, platform charges, and other hidden costs. Please review your charges and try to offer more competitive pric"
+    ]
+   }
+  },
+  "Upstox": {
+   "reviews": 1161,
+   "from": "2026-09-26",
+   "to": "2026-12-13",
+   "negative_pct": 32.4,
+   "avg_stars": 3.56,
+   "llm_labelled_pct": 99.9,
+   "negative_by_journey": [
+    {
+     "journey": "general",
+     "share_pct": 23.9,
+     "count": 90,
+     "top_issue": "other"
+    },
+    {
+     "journey": "orders_trading",
+     "share_pct": 20.5,
+     "count": 77,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "charges_pricing",
+     "share_pct": 17.6,
+     "count": 66,
+     "top_issue": "unexpected_charges"
+    },
+    {
+     "journey": "app_performance",
+     "share_pct": 12.0,
+     "count": 45,
+     "top_issue": "crash_slow"
+    },
+    {
+     "journey": "support_service",
+     "share_pct": 9.8,
+     "count": 37,
+     "top_issue": "poor_support"
+    },
+    {
+     "journey": "funds",
+     "share_pct": 9.3,
+     "count": 35,
+     "top_issue": "delay"
+    },
+    {
+     "journey": "portfolio_tracking",
+     "share_pct": 3.2,
+     "count": 12,
+     "top_issue": "failure"
+    },
+    {
+     "journey": "account_access",
+     "share_pct": 1.9,
      "count": 7,
      "top_issue": "failure"
     },
     {
      "journey": "onboarding_kyc",
-     "share_pct": 0.4,
+     "share_pct": 1.6,
+     "count": 6,
+     "top_issue": "confusing_ux"
+    },
+    {
+     "journey": "discovery_research",
+     "share_pct": 0.3,
      "count": 1,
      "top_issue": "confusing_ux"
     }
    ],
    "quotes": {
     "general": [
-     "The basics of this app are not right and they keep updating on a weekly or early basis without informing their customers and as per response received the first and foremost priorit",
-     "Please change the interface keep update app but old interface was quiet good then the current one... Current one looks like very gich gich..."
-    ],
-    "charges_pricing": [
-     "Their charges are one of the highest as compared to Grow and Zerodha. When looking at the total charges it really hurts the pocket. Planning to close the account and switch to some",
-     "one of the most complicated trading app among peers.Not user friendly,not compatible,more bugs.When is comes to charges more brokerage, high AMC and even to withdraw money instantl"
+     "When trying to open (new) accounts of family members through referrals, Upstox is sending me messages telling that for some reasons I won't be getting the refferal rewards, out of ",
+     "The basics of this app are not right and they keep updating on a weekly or early basis without informing their customers and as per response received the first and foremost priorit"
     ],
     "orders_trading": [
-     "Is there any proper developer or tester in your technical team? You rolled out a mandatory update today and after that, I can able to only blank charts in Spot, stocks and options ",
-     "Options trading is nothing but a scam that tricks people into losing their money.\u201d"
+     "Upstox is one of the worst demat account applications I have ever used. When it comes to options trading, it is absolutely terrible. There is so much information crammed onto a sin",
+     "This application charges a lot, and many times you have to add balance to make a sale, think what will happen if there is no money in the account at that time, and many times after"
+    ],
+    "charges_pricing": [
+     "Very disappointed with the hidden and excessive brokerage charges. For a small trade amount, \u20b9700\u2013\u20b91000 was unexpectedly added as charges without clear prior breakdown. Please reso",
+     "worst and worst app brokerage is too high please don't install this app"
     ]
    }
   }
@@ -340,70 +340,70 @@
  "journey_gap": [
   {
    "journey": "general",
-   "angel_one_pct": 26.3,
-   "peer_avg_pct": 17.5,
-   "gap_pp": 8.9
+   "angel_one_pct": 27.3,
+   "peer_avg_pct": 18.3,
+   "gap_pp": 9.0
   },
   {
    "journey": "app_performance",
-   "angel_one_pct": 15.2,
-   "peer_avg_pct": 8.3,
+   "angel_one_pct": 16.1,
+   "peer_avg_pct": 9.2,
    "gap_pp": 6.9
   },
   {
-   "journey": "onboarding_kyc",
-   "angel_one_pct": 4.1,
-   "peer_avg_pct": 1.6,
-   "gap_pp": 2.5
-  },
-  {
-   "journey": "orders_trading",
-   "angel_one_pct": 19.3,
-   "peer_avg_pct": 18.5,
-   "gap_pp": 0.8
-  },
-  {
-   "journey": "account_access",
-   "angel_one_pct": 3.5,
-   "peer_avg_pct": 3.3,
-   "gap_pp": 0.2
-  },
-  {
-   "journey": "support_service",
-   "angel_one_pct": 7.0,
-   "peer_avg_pct": 7.2,
-   "gap_pp": -0.2
-  },
-  {
-   "journey": "portfolio_tracking",
-   "angel_one_pct": 0.6,
-   "peer_avg_pct": 3.3,
-   "gap_pp": -2.7
+   "journey": "discovery_research",
+   "angel_one_pct": 3.4,
+   "peer_avg_pct": 1.0,
+   "gap_pp": 2.3
   },
   {
    "journey": "charges_pricing",
-   "angel_one_pct": 8.8,
-   "peer_avg_pct": 12.8,
-   "gap_pp": -4.0
+   "angel_one_pct": 12.4,
+   "peer_avg_pct": 11.9,
+   "gap_pp": 0.5
+  },
+  {
+   "journey": "onboarding_kyc",
+   "angel_one_pct": 3.1,
+   "peer_avg_pct": 2.8,
+   "gap_pp": 0.3
+  },
+  {
+   "journey": "account_access",
+   "angel_one_pct": 2.5,
+   "peer_avg_pct": 3.2,
+   "gap_pp": -0.6
+  },
+  {
+   "journey": "portfolio_tracking",
+   "angel_one_pct": 1.4,
+   "peer_avg_pct": 3.1,
+   "gap_pp": -1.7
+  },
+  {
+   "journey": "support_service",
+   "angel_one_pct": 6.8,
+   "peer_avg_pct": 8.9,
+   "gap_pp": -2.2
   },
   {
    "journey": "funds",
-   "angel_one_pct": 5.8,
-   "peer_avg_pct": 10.8,
-   "gap_pp": -5.0
+   "angel_one_pct": 3.7,
+   "peer_avg_pct": 8.1,
+   "gap_pp": -4.4
   },
   {
-   "journey": "discovery_research",
-   "angel_one_pct": 9.4,
-   "peer_avg_pct": 16.7,
-   "gap_pp": -7.3
+   "journey": "orders_trading",
+   "angel_one_pct": 23.4,
+   "peer_avg_pct": 33.6,
+   "gap_pp": -10.2
   }
  ],
  "run": {
-  "date": "2026-11-11",
-  "reviews_total": 3200,
-  "new_reviews": 3200,
-  "llm_requests": 160,
+  "date": "2026-12-14",
+  "reviews_total": 5572,
+  "new_reviews": 2372,
+  "llm_requests": 279,
   "llm_errors": [],
   "llm_used": true
  }
