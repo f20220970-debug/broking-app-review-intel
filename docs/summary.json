@@ -1,72 +1,72 @@
 {
  "apps": {
   "Angel One": {
-   "reviews": 1598,
+   "reviews": 2044,
    "from": "2026-10-27",
-   "to": "2026-12-13",
-   "negative_pct": 22.2,
-   "avg_stars": 3.92,
+   "to": "2026-12-20",
+   "negative_pct": 21.2,
+   "avg_stars": 3.96,
    "llm_labelled_pct": 100.0,
    "negative_by_journey": [
     {
      "journey": "general",
-     "share_pct": 27.3,
-     "count": 97,
+     "share_pct": 28.4,
+     "count": 123,
      "top_issue": "other"
     },
     {
      "journey": "orders_trading",
-     "share_pct": 23.4,
-     "count": 83,
+     "share_pct": 24.5,
+     "count": 106,
      "top_issue": "crash_slow"
     },
     {
      "journey": "app_performance",
-     "share_pct": 16.1,
-     "count": 57,
+     "share_pct": 15.2,
+     "count": 66,
      "top_issue": "crash_slow"
     },
     {
      "journey": "charges_pricing",
-     "share_pct": 12.4,
-     "count": 44,
+     "share_pct": 12.0,
+     "count": 52,
      "top_issue": "unexpected_charges"
     },
     {
      "journey": "support_service",
-     "share_pct": 6.8,
-     "count": 24,
+     "share_pct": 6.9,
+     "count": 30,
      "top_issue": "poor_support"
     },
     {
      "journey": "funds",
-     "share_pct": 3.7,
-     "count": 13,
+     "share_pct": 3.5,
+     "count": 15,
      "top_issue": "delay"
     },
     {
      "journey": "discovery_research",
-     "share_pct": 3.4,
-     "count": 12,
+     "share_pct": 3.0,
+     "count": 13,
      "top_issue": "missing_feature"
     },
     {
      "journey": "onboarding_kyc",
-     "share_pct": 3.1,
+     "share_pct": 2.5,
      "count": 11,
      "top_issue": "failure"
     },
     {
      "journey": "account_access",
      "share_pct": 2.5,
-     "count": 9,
+     "count": 11,
      "top_issue": "failure"
     },
     {
      "journey": "portfolio_tracking",
      "share_pct": 1.4,
-     "count": 5,
-     "top_issue": "missing_feature"
+     "count": 6,
+     "top_issue": "failure"
     }
    ],
    "quotes": {
@@ -85,70 +85,70 @@
    }
   },
   "Zerodha Kite": {
-   "reviews": 1214,
+   "reviews": 1306,
    "from": "2026-09-23",
-   "to": "2026-12-13",
-   "negative_pct": 29.1,
-   "avg_stars": 3.66,
-   "llm_labelled_pct": 100.0,
+   "to": "2026-12-20",
+   "negative_pct": 29.3,
+   "avg_stars": 3.64,
+   "llm_labelled_pct": 99.9,
    "negative_by_journey": [
     {
      "journey": "orders_trading",
-     "share_pct": 56.7,
-     "count": 200,
+     "share_pct": 55.9,
+     "count": 214,
      "top_issue": "failure"
     },
     {
      "journey": "general",
-     "share_pct": 10.8,
-     "count": 38,
+     "share_pct": 12.0,
+     "count": 46,
      "top_issue": "other"
     },
     {
      "journey": "app_performance",
-     "share_pct": 7.6,
-     "count": 27,
+     "share_pct": 7.8,
+     "count": 30,
      "top_issue": "crash_slow"
     },
     {
      "journey": "charges_pricing",
      "share_pct": 5.7,
-     "count": 20,
+     "count": 22,
      "top_issue": "unexpected_charges"
     },
     {
      "journey": "support_service",
-     "share_pct": 5.1,
-     "count": 18,
+     "share_pct": 5.2,
+     "count": 20,
      "top_issue": "poor_support"
     },
     {
      "journey": "account_access",
-     "share_pct": 4.2,
+     "share_pct": 3.9,
      "count": 15,
      "top_issue": "failure"
     },
     {
      "journey": "funds",
-     "share_pct": 4.2,
+     "share_pct": 3.9,
      "count": 15,
      "top_issue": "delay"
     },
     {
      "journey": "discovery_research",
      "share_pct": 2.3,
-     "count": 8,
+     "count": 9,
      "top_issue": "missing_feature"
     },
     {
      "journey": "onboarding_kyc",
-     "share_pct": 1.7,
+     "share_pct": 1.6,
      "count": 6,
      "top_issue": "failure"
     },
     {
      "journey": "portfolio_tracking",
-     "share_pct": 1.7,
+     "share_pct": 1.6,
      "count": 6,
      "top_issue": "failure"
     }
@@ -159,8 +159,8 @@
      "In the Zerodha trading app, there is currently no option to set both a stop-loss and a take-profit directly on the chart. Could you please add this feature in a future update?"
     ],
     "general": [
-     "Company Ok, But Your app is old, see Upstox App They Developed every month and All Details User Friendly... Your App Total Waste",
-     "Sabse Dhatiya App, interface was no user friendly,"
+     "Unnecessary changes to an interface that was already working perfectly. Instead of improving the user experience, these updates have made navigation more confusing and frustrating.",
+     "old zerodha user interface was good. make it previous version"
     ],
     "app_performance": [
      "New update as of 11 Dec is very worst. The usability is horrible. The bottom bar menu redesign is very worst and not user friendly. Pls add support to arrange and customise bottom ",
@@ -169,82 +169,82 @@
    }
   },
   "Groww": {
-   "reviews": 1599,
+   "reviews": 2382,
    "from": "2026-11-04",
-   "to": "2026-12-13",
-   "negative_pct": 11.1,
-   "avg_stars": 4.43,
+   "to": "2026-12-20",
+   "negative_pct": 10.7,
+   "avg_stars": 4.45,
    "llm_labelled_pct": 100.0,
    "negative_by_journey": [
     {
-     "journey": "orders_trading",
-     "share_pct": 23.6,
-     "count": 42,
-     "top_issue": "failure"
-    },
-    {
      "journey": "general",
-     "share_pct": 20.2,
-     "count": 36,
+     "share_pct": 25.2,
+     "count": 64,
      "top_issue": "other"
     },
     {
+     "journey": "orders_trading",
+     "share_pct": 22.0,
+     "count": 56,
+     "top_issue": "failure"
+    },
+    {
      "journey": "charges_pricing",
-     "share_pct": 12.4,
-     "count": 22,
+     "share_pct": 11.8,
+     "count": 30,
      "top_issue": "unexpected_charges"
     },
     {
      "journey": "support_service",
-     "share_pct": 11.8,
-     "count": 21,
+     "share_pct": 10.6,
+     "count": 27,
      "top_issue": "poor_support"
     },
     {
      "journey": "funds",
-     "share_pct": 10.7,
-     "count": 19,
+     "share_pct": 9.4,
+     "count": 24,
      "top_issue": "delay"
     },
     {
      "journey": "app_performance",
-     "share_pct": 7.9,
-     "count": 14,
+     "share_pct": 7.5,
+     "count": 19,
      "top_issue": "crash_slow"
     },
     {
      "journey": "onboarding_kyc",
-     "share_pct": 5.1,
-     "count": 9,
+     "share_pct": 4.7,
+     "count": 12,
      "top_issue": "failure"
     },
     {
      "journey": "portfolio_tracking",
-     "share_pct": 4.5,
-     "count": 8,
+     "share_pct": 4.3,
+     "count": 11,
      "top_issue": "missing_feature"
     },
     {
      "journey": "account_access",
-     "share_pct": 3.4,
-     "count": 6,
-     "top_issue": "failure"
+     "share_pct": 3.1,
+     "count": 8,
+     "top_issue": "missing_feature"
     },
     {
      "journey": "discovery_research",
-     "share_pct": 0.6,
-     "count": 1,
+     "share_pct": 1.2,
+     "count": 3,
      "top_issue": "missing_feature"
     }
    ],
    "quotes": {
-    "orders_trading": [
-     "maha Ghatia app...bahut hi baar hang hoti hai aur loss hume bear karna padta hai\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21",
-     "app is good. but chart and prices especially strike prices take time longer than usual to refresh.... interface is good and simple. pls improve in above addressed issues.. still th"
-    ],
     "general": [
      "bekar app. ghatiya app. shame on this kind of app. zero\u2b50 to this app. bilkul bekar app hai. don't trust this kind of app. option nhi hai main toh zero \u2b50 hi doonga. sebi ko monitori",
      "yusuf ali saiyad"
+    ],
+    "orders_trading": [
+     "maha Ghatia app...bahut hi baar hang hoti hai aur loss hume bear karna padta hai\ud83d\ude21\ud83d\ude21\ud83d\ude21\ud83d\ude21",
+     "I recently started Options trading before a month ago and was thinking the app was really good. I did not face any issues with Share trading and Mutual Funds sections. But this F&O"
     ],
     "charges_pricing": [
      "It's user friendly but charges are too high compared to its competitor.",
@@ -253,71 +253,71 @@
    }
   },
   "Upstox": {
-   "reviews": 1161,
+   "reviews": 1264,
    "from": "2026-09-26",
-   "to": "2026-12-13",
-   "negative_pct": 32.4,
-   "avg_stars": 3.56,
+   "to": "2026-12-20",
+   "negative_pct": 32.1,
+   "avg_stars": 3.58,
    "llm_labelled_pct": 99.9,
    "negative_by_journey": [
     {
      "journey": "general",
-     "share_pct": 23.9,
-     "count": 90,
+     "share_pct": 24.4,
+     "count": 99,
      "top_issue": "other"
     },
     {
      "journey": "orders_trading",
-     "share_pct": 20.5,
-     "count": 77,
+     "share_pct": 20.9,
+     "count": 85,
      "top_issue": "failure"
     },
     {
      "journey": "charges_pricing",
-     "share_pct": 17.6,
-     "count": 66,
+     "share_pct": 17.2,
+     "count": 70,
      "top_issue": "unexpected_charges"
     },
     {
      "journey": "app_performance",
-     "share_pct": 12.0,
-     "count": 45,
+     "share_pct": 11.6,
+     "count": 47,
      "top_issue": "crash_slow"
     },
     {
      "journey": "support_service",
-     "share_pct": 9.8,
-     "count": 37,
+     "share_pct": 9.6,
+     "count": 39,
      "top_issue": "poor_support"
     },
     {
      "journey": "funds",
-     "share_pct": 9.3,
-     "count": 35,
+     "share_pct": 9.4,
+     "count": 38,
      "top_issue": "delay"
     },
     {
      "journey": "portfolio_tracking",
-     "share_pct": 3.2,
+     "share_pct": 3.0,
      "count": 12,
      "top_issue": "failure"
     },
     {
      "journey": "account_access",
-     "share_pct": 1.9,
+     "share_pct": 1.7,
      "count": 7,
      "top_issue": "failure"
     },
     {
      "journey": "onboarding_kyc",
-     "share_pct": 1.6,
+     "share_pct": 1.5,
      "count": 6,
      "top_issue": "confusing_ux"
     },
     {
      "journey": "discovery_research",
-     "share_pct": 0.3,
-     "count": 1,
+     "share_pct": 0.7,
+     "count": 3,
      "top_issue": "confusing_ux"
     }
    ],
@@ -340,70 +340,70 @@
  "journey_gap": [
   {
    "journey": "general",
-   "angel_one_pct": 27.3,
-   "peer_avg_pct": 18.3,
-   "gap_pp": 9.0
+   "angel_one_pct": 28.4,
+   "peer_avg_pct": 20.5,
+   "gap_pp": 7.9
   },
   {
    "journey": "app_performance",
-   "angel_one_pct": 16.1,
-   "peer_avg_pct": 9.2,
-   "gap_pp": 6.9
+   "angel_one_pct": 15.2,
+   "peer_avg_pct": 9.0,
+   "gap_pp": 6.3
   },
   {
    "journey": "discovery_research",
-   "angel_one_pct": 3.4,
-   "peer_avg_pct": 1.0,
-   "gap_pp": 2.3
+   "angel_one_pct": 3.0,
+   "peer_avg_pct": 1.4,
+   "gap_pp": 1.6
   },
   {
    "journey": "charges_pricing",
-   "angel_one_pct": 12.4,
-   "peer_avg_pct": 11.9,
-   "gap_pp": 0.5
+   "angel_one_pct": 12.0,
+   "peer_avg_pct": 11.6,
+   "gap_pp": 0.4
   },
   {
    "journey": "onboarding_kyc",
-   "angel_one_pct": 3.1,
-   "peer_avg_pct": 2.8,
-   "gap_pp": 0.3
+   "angel_one_pct": 2.5,
+   "peer_avg_pct": 2.6,
+   "gap_pp": -0.0
   },
   {
    "journey": "account_access",
    "angel_one_pct": 2.5,
-   "peer_avg_pct": 3.2,
-   "gap_pp": -0.6
+   "peer_avg_pct": 2.9,
+   "gap_pp": -0.4
   },
   {
    "journey": "portfolio_tracking",
    "angel_one_pct": 1.4,
-   "peer_avg_pct": 3.1,
-   "gap_pp": -1.7
+   "peer_avg_pct": 3.0,
+   "gap_pp": -1.6
   },
   {
    "journey": "support_service",
-   "angel_one_pct": 6.8,
-   "peer_avg_pct": 8.9,
-   "gap_pp": -2.2
+   "angel_one_pct": 6.9,
+   "peer_avg_pct": 8.5,
+   "gap_pp": -1.6
   },
   {
    "journey": "funds",
-   "angel_one_pct": 3.7,
-   "peer_avg_pct": 8.1,
-   "gap_pp": -4.4
+   "angel_one_pct": 3.5,
+   "peer_avg_pct": 7.6,
+   "gap_pp": -4.1
   },
   {
    "journey": "orders_trading",
-   "angel_one_pct": 23.4,
-   "peer_avg_pct": 33.6,
-   "gap_pp": -10.2
+   "angel_one_pct": 24.5,
+   "peer_avg_pct": 33.0,
+   "gap_pp": -8.5
   }
  ],
  "run": {
-  "date": "2026-12-14",
-  "reviews_total": 5572,
-  "new_reviews": 2372,
-  "llm_requests": 279,
+  "date": "2026-12-21",
+  "reviews_total": 6996,
+  "new_reviews": 1424,
+  "llm_requests": 72,
   "llm_errors": [],
   "llm_used": true
  }
